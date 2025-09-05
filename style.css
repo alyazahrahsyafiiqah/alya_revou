@@ -1,0 +1,169 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #F0F3FA, #8AAEE0);
+  color: #395886;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.todo-container {
+  background: #D5DEEF;
+  padding: 20px;
+  border-radius: 12px;
+  width: 480px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  position: relative;
+}
+
+/* Gambar header */
+.header-img {
+  position: absolute;
+  top: -80px; /* jarak dari atas */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header-img img {
+  width: 120px;  /* ukuran gambar */
+  height: auto;
+}
+
+.todo-container h2 {
+  margin: 70px 0 15px 0; /* kasih space biar gak ketutupan gambar */
+  font-size: 22px;
+  color: #395886;
+}
+
+/* Input */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-section input {
+  padding: 10px;
+  border: 1px solid #B1C9EF;
+  border-radius: 6px;
+  outline: none;
+  background: #F0F3FA;
+  color: #395886;
+}
+
+#taskInput {
+  flex: 1;
+}
+
+#dateInput {
+  width: 140px;
+}
+
+#addBtn {
+  background: #638ECB;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 15px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.3s;
+}
+
+#addBtn:hover {
+  background: #395886;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.actions button {
+  background: #8AAEE0;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  background: #638ECB;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #F0F3FA;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background: #B1C9EF;
+  color: #395886;
+}
+
+th, td {
+  padding: 12px;
+  font-size: 14px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #D5DEEF;
+}
+
+.empty {
+  padding: 20px;
+  text-align: center;
+  color: #638ECB;
+}
+
+/* Status & Buttons */
+.status-done {
+  color: #238636;
+  font-weight: bold;
+}
+
+.btn-complete {
+  background: #638ECB;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-complete:hover {
+  background: #395886;
+}
+
+.btn-delete {
+  background: #d9534f;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background: #b52b27;
+}
